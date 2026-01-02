@@ -1,0 +1,95 @@
+.movie-details-page {
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.movie-details-section {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  margin: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.movie-poster-detail {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.movie-title-detail {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.overview-section h3 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.movie-overview {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.cast-section {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  margin: 0 2rem 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.cast-section-title {
+  font-size: 2rem;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.cast-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.cast-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cast-image {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.cast-info {
+  text-align: center;
+}
+
+.cast-name {
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.cast-character {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .movie-details-section,
+  .cast-section {
+    margin: 1rem;
+  }
+  
+  .movie-title-detail {
+    font-size: 1.8rem;
+  }
+}
